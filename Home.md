@@ -1,1 +1,39 @@
-Welcome to the kube-power wiki!
+kube-power turns Argo CD applications off and on, by hand, to free CPU and memory on Kubernetes clusters,
+without ever deleting data. Stopping an app pauses its Argo CD auto-sync and scales its workloads to 0,
+saving their replicas on them; starting puts everything back and turns auto-sync on again.
+
+![Cards view](images/cards.png)
+
+## Getting started
+
+- [Quick start](Quick-start): kube-power running in five minutes
+- [Installation](Installation): the Helm chart, the ingress, login, the protected apps
+- [Upgrading](Upgrading)
+
+## Configure
+
+- [Clusters](Clusters): the cluster kube-power runs in and remote ones, where the Applications live
+- [Stop and start](Stop-and-start): what each kind of app goes through, operator recipes, app of apps
+- [Authentication](Authentication) and [roles](RBAC)
+- [Security](Security): what kube-power can and cannot do
+- [Metrics](Metrics)
+
+## Use the UI
+
+- [Cards view](Cards-view) (the default), [Table view](Table-view), [Nodes view](Nodes-view)
+
+## Reference
+
+- [Configuration](Configuration): every setting
+- [Chart values](Chart-values)
+- [API](API)
+- [Permissions](Permissions): the Kubernetes permissions kube-power uses, one by one
+
+## Help
+
+- [Troubleshooting](Troubleshooting)
+- [Development](Development)
+
+---
+
+_This page is generated from [docs/README.md](https://github.com/Arcanexus/kube-power/blob/main/docs/README.md): edit it there._
