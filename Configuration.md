@@ -21,7 +21,7 @@ trustedProxies: [127.0.0.0/8, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 100.64.
                                # whose X-Forwarded-* headers are believed, see below
 schedules:                     # stops and starts at given times, see the Schedules page
   timezone: Europe/Paris
-  rules: []                    # name, action (stop, start), cron, timezone, apps, categories, clusters, force, paused
+  rules: []                    # name, action (stop, start), cron or at, until, timezone, apps, categories, clusters, force, paused
 clusters:
   inCluster: true              # the cluster kube-power runs in
   inClusterName: in-cluster
@@ -124,11 +124,10 @@ losesData: [speedtest-tracker]   # its database is in an emptyDir
 ```yaml
 schedules:
   rules:
-    - {name: media-night, action: stop, cron: "0 23 * * MON-FRI", categories: [media]}
-    - {name: media-morning, action: start, cron: "0 7 * * MON-FRI", categories: [media]}
+    - {name: media-night, action: stop, cron: "0 23 * * MON-FRI", until: "0 7 * * *", categories: [media]}
 ```
 
-Every key, the crontab format and what a rule does: [schedules](Schedules).
+Every key, the crontab format, what a rule does and how rules combine: [schedules](Schedules).
 
 ## A typical list of protected apps
 
