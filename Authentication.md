@@ -287,7 +287,7 @@ signed with `session.key`: nothing is stored on the server, and a restarted pod 
 It lasts `sessionDuration` (24h by default) and is closed by *Se déconnecter*, in the user menu.
 
 A wrong password is answered after one second, and logged with the name tried and the address of
-the client (`X-Forwarded-For` behind an ingress).
+the client (`X-Forwarded-For` behind a [trusted proxy](Configuration#trusted-proxies)).
 
 ## API and metrics
 
