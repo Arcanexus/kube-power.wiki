@@ -11,6 +11,7 @@
 - [Clusters](Clusters)
 - [Stop and start](Stop-and-start)
 - [Schedules](Schedules)
+- [Notifications](Notifications)
 - [Authentication](Authentication)
 - [RBAC](RBAC)
 - [Security](Security)

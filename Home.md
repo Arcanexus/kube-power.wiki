@@ -15,6 +15,7 @@ saving their replicas on them; starting puts everything back and turns auto-sync
 - [Clusters](Clusters): the cluster kube-power runs in and remote ones, where the Applications live
 - [Stop and start](Stop-and-start): what each kind of app goes through, operator recipes, app of apps
 - [Schedules](Schedules): turn apps off and on at given times
+- [Notifications](Notifications): a message when a stop or a start fails (ntfy, Discord, Telegram, webhook)
 - [Authentication](Authentication) and [roles](RBAC)
 - [Security](Security): what kube-power can and cannot do
 - [Metrics](Metrics)
