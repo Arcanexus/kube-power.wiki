@@ -100,7 +100,7 @@ Each stop and start:
 - adds an entry to the `kube-power-history` ConfigMap in kube-power's namespace (the last
   `historySize` actions, 100 by default, newest first): when, cluster, app, action, user (`schedule:<rule>` for a [schedule rule](Schedules)), result, duration;
 - creates a Kubernetes Event on the Application (`Stopped`, `Started`, `StopFailed`, `StartFailed`);
-- logs one JSON line with `"event": "power"`, `action`, `cluster`, `app`, `user`, `result` and `durationS`.
+- logs one line with `"event": "power"`, `action`, `cluster`, `app`, `user`, `result` and `durationS` (a warning with the reason when it failed).
 
 ---
 

@@ -23,6 +23,7 @@ saving their replicas on them; starting puts everything back and turns auto-sync
 ## Use the UI
 
 - [Cards view](Cards-view) (the default), [Table view](Table-view), [Nodes view](Nodes-view)
+- [Administration page](Administration): the configuration in use, the clusters, the API keys, the logs
 
 ## Reference
 

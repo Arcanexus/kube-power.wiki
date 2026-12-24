@@ -22,6 +22,7 @@
 - [Cards view](Cards-view)
 - [Table view](Table-view)
 - [Nodes view](Nodes-view)
+- [Administration](Administration)
 
 **Reference**
 
